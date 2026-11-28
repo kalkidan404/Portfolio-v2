@@ -2,47 +2,52 @@ const projects = [
   
 {
   id: 1,
-  title: "FormIt",
-  type: "Survey Builder Web Application",
+  title: "Treehouse",
+  type: "Book Sharing & Community Platform",
 
   description:
-    "A survey creation platform where users can create surveys, share them through unique links, collect responses, and view submitted answers through a personalized dashboard.",
+    "A book-sharing platform where readers can discover books listed by others, offer their own books for borrowing, swapping, selling, or renting, connect with other readers, exchange messages, and participate in reading communities.",
 
   whyBuilt:
-    "I built FormIt to strengthen my full-stack web development skills by developing a complete application with user authentication, survey management, database relationships, and response collection.",
+    "I built Treehouse to create a community-driven platform that makes sharing physical books easier while strengthening my full-stack development skills. The project allowed me to work with complex database relationships, authentication, real-time communication, and features that support interactions between users.",
 
   howBuilt:
-    "Built with React, Node.js, and Express.js. Used PostgreSQL with Prisma ORM for data management and implemented authentication, survey creation, question and option management, public survey submissions, and individual response viewing.",
+    "Built with React, TypeScript, Node.js, and Express.js. Used PostgreSQL with Prisma ORM for relational data management and Supabase for database and storage infrastructure. Implemented JWT-based authentication, book listings, user connections, real-time messaging with Socket.IO, and public and private reading clubs.",
 
   stack: [
     "React",
+    "TypeScript",
     "Vite",
+    "Tailwind CSS",
     "Node.js",
     "Express.js",
     "PostgreSQL",
     "Prisma ORM",
-    "JavaScript",
-    "CSS"
+    "Supabase",
+    "JWT",
+    "Socket.IO"
   ],
 
   features: [
-    "User authentication",
-    "Survey creation and management",
-    "Question and answer option management",
-    "Shareable survey links",
-    "Public survey submissions",
-    "Response collection",
-    "Individual response viewing",
-    "Dashboard statistics",
-    "Survey search",
+    "User registration and authentication",
+    "Guest book discovery",
+    "Book listing creation and management",
+    "Borrow, swap, sell, and rent listing options",
+    "Book availability management",
+    "Book discovery and browsing",
+    "User profiles",
+    "Friend requests and user connections",
+    "Direct messaging",
+    "Real-time communication",
+    "Public reading club discovery",
+    "Private invite-only reading clubs",
+    "Club membership and approval management",
     "Responsive interface"
   ],
 
-  github: "https://github.com/kalkidan404/survey_App",
-  live: "https://survey-app-two-phi.vercel.app/",
+  github: "https://github.com/kalkidan404/Treehouse",
+  live: "https://treehouse-black.vercel.app/",
 },
-
-
   {
   id: 2,
   title: "RoyalView",
