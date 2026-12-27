@@ -281,20 +281,20 @@ html[data-theme="dark"] .hero-bg-img {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(246, 238, 223, 0.85) 0%,
-    rgba(246, 238, 223, 0.42) 26%,
-    rgba(246, 238, 223, 0.05) 50%,
-    transparent 100%
+    rgba(246, 238, 223, 0.94) 0%,
+    rgba(246, 238, 223, 0.82) 34%,
+    rgba(246, 238, 223, 0.35) 52%,
+    transparent 68%
   );
 }
 
 html[data-theme="dark"] .hero-bg-scrim {
   background: linear-gradient(
     90deg,
-    var(--ground) 0%,
-    rgba(21, 37, 39, 0.84) 36%,
-    rgba(21, 37, 39, 0.38) 68%,
-    rgba(21, 37, 39, 0.14) 100%
+    rgba(21, 37, 39, 0.94) 0%,
+    rgba(21, 37, 39, 0.82) 36%,
+    rgba(21, 37, 39, 0.42) 56%,
+    transparent 74%
   );
 }
 
@@ -363,14 +363,15 @@ html[data-theme="dark"] .hero-bg-scrim {
 .hero-subtitle {
   margin: 0 0 32px;
   font-size: 16px;
+  font-weight: 500;
   line-height: 1.65;
-  color: var(--muted);
+  color: var(--ink);
   max-width: 450px;
 }
 
 .hero-subtitle strong {
   color: var(--ink);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .hero-cta-row {
