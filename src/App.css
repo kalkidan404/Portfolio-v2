@@ -1724,6 +1724,13 @@ html[data-theme="dark"] .field-error {
   color: var(--muted);
 }
 
+.footer-quote {
+  font-family: "Fraunces", "Playfair Display", Georgia, serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--ink);
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;
