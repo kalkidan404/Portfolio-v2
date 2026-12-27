@@ -1,0 +1,38 @@
+{
+  "publicApproved": true,
+  "source": "Approved Technical Skills Inventory",
+  "categories": [
+    {
+      "name": "Programming languages",
+      "items": ["Python", "JavaScript", "TypeScript", "Java", "C++", "SQL"]
+    },
+    {
+      "name": "Frontend development",
+      "items": ["HTML", "CSS", "React", "Next.js", "Vite", "Tailwind CSS"]
+    },
+    {
+      "name": "Backend development",
+      "items": ["Node.js", "Express.js", "Flask", "FastAPI", "REST APIs"]
+    },
+    {
+      "name": "Data science & numerical computing",
+      "items": ["NumPy", "Pandas", "Matplotlib"]
+    },
+    {
+      "name": "Machine learning",
+      "items": ["Scikit-learn", "Data preprocessing", "Feature engineering", "Regression", "Classification", "Clustering", "PCA", "Cross-validation", "Model evaluation"]
+    },
+    {
+      "name": "Deep learning",
+      "items": ["PyTorch", "Neural Networks", "CNN", "RNN", "LSTM", "NLP"]
+    },
+    {
+      "name": "Databases",
+      "items": ["PostgreSQL", "MySQL", "SQLite", "Prisma ORM", "Supabase", "Neon"]
+    },
+    {
+      "name": "Tools & platforms",
+      "items": ["Git", "GitHub", "GitLab", "VS Code", "Figma", "Docker", "Vercel", "Render", "Netlify", "Cloudinary"]
+    }
+  ]
+}

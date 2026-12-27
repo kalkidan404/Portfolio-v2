@@ -1,0 +1,15 @@
+{
+  "publicApproved": true,
+  "source": "Approved Working & Learning Style",
+  "principle": "Learn → Understand → Build → Experiment → Make mistakes → Debug → Explain",
+  "habits": [
+    "Prefers understanding concepts deeply rather than memorizing instructions.",
+    "Learns through clear explanation and practical implementation.",
+    "Values structured learning paths with clear milestones.",
+    "Prefers direct, honest feedback over excessive encouragement.",
+    "Wants technical decisions supported by clear reasoning.",
+    "Likes documentation-first development (as seen in Tera and Campus Business Hub).",
+    "Prefers building meaningful projects over superficial demonstrations.",
+    "Values factual accuracy and dislikes exaggerated claims about technical abilities."
+  ]
+}

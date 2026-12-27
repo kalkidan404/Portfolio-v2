@@ -1,0 +1,36 @@
+{
+  "publicApproved": true,
+  "note": "Preliminary observations — editable hypotheses awaiting Kalkidan's approval, not confirmed personal traits.",
+  "items": [
+    {
+      "id": "multiple-goals",
+      "area": "Managing multiple goals",
+      "observation": "Sometimes works across several interests and projects simultaneously.",
+      "status": "preliminary_observation"
+    },
+    {
+      "id": "perfectionism",
+      "area": "Perfectionism",
+      "observation": "Has high quality expectations and can spend considerable time refining details.",
+      "status": "preliminary_observation"
+    },
+    {
+      "id": "prioritization",
+      "area": "Prioritization",
+      "observation": "Has many technical interests that compete for attention.",
+      "status": "preliminary_observation"
+    },
+    {
+      "id": "stopping-point",
+      "area": "Knowing when to stop refining",
+      "observation": "Sometimes explores topics deeply before moving forward.",
+      "status": "preliminary_observation"
+    },
+    {
+      "id": "decision-confidence",
+      "area": "Confidence in decisions",
+      "observation": "Occasionally revisits decisions and seeks additional confirmation.",
+      "status": "preliminary_observation"
+    }
+  ]
+}

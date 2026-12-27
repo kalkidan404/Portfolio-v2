@@ -1,44 +1,71 @@
-import { useState } from "react";
-
+import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import Bookshelf from "./components/BookShelf";
-import ProjectReader from "./components/projectReader";
-
-import projects from "./data/projects";
-
+import AboutSection from "./components/AboutSection";
+import WorkSection from "./components/WorkSection";
+import SkillsSection from "./components/SkillsSection";
+import CommunitySection from "./components/CommunitySection";
+import ContactSection from "./components/ContactSection";
+import Footer from "./components/Footer";
+import ButterflyCursor from "./components/ButterflyCursor";
 import "./App.css";
 
-function App() {
-  const [selectedProject, setSelectedProject] = useState(null);
+export default function App() {
+  const [theme, setTheme] = useState("light");
+  const [activeSection, setActiveSection] = useState("about");
 
-  const openProject = (project) => {
-    setSelectedProject(project);
-  };
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+  }, [theme]);
 
-  const closeProject = () => {
-    setSelectedProject(null);
+  useEffect(() => {
+    const ids = ["about", "work", "skills", "contact"];
+    const elements = ids
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    if (!elements.length || typeof IntersectionObserver === "undefined") {
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        }
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+
+    elements.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === "light" ? "dark" : "light"));
   };
 
   return (
-    <div className="app">
-      <Navbar />
+    <div className="app-shell">
+      <ButterflyCursor />
+      <Navbar
+        theme={theme}
+        onToggleTheme={toggleTheme}
+        activeSection={activeSection}
+      />
 
       <main>
         <Hero />
-
-        <Bookshelf
-          projects={projects}
-          onProjectClick={openProject}
-        />
+        <AboutSection />
+        <WorkSection />
+        <SkillsSection />
+        <CommunitySection />
+        <ContactSection />
       </main>
 
-      <ProjectReader
-        project={selectedProject}
-        onClose={closeProject}
-      />
+      <Footer />
     </div>
   );
 }
-
-export default App;

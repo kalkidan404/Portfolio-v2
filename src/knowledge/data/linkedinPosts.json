@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "status": "awaiting_authorized_export",
+  "note": "No LinkedIn posts have been imported yet. Use `npm run import-linkedin -- <path-to-export.csv-or-json> [--approve]` to ingest authorized LinkedIn post exports.",
+  "posts": []
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Kalkidan Shewit",
+  "title": "Information Systems Student | Aspiring Software & AI/ML Developer",
+  "contact": {
+    "email": "kalrokal000@gmail.com",
+    "phone": "[Phone Number]",
+    "location": "Addis Ababa, Ethiopia",
+    "linkedin": "linkedin.com/in/kalkidan-shewit-9601a8367",
+    "github": "github.com/kalkidan404",
+    "portfolio": "[Portfolio URL]"
+  },
+  "profile": "Information Systems student with an interest in software development, full-stack application development, artificial intelligence, and machine learning. Experienced in developing practical software projects involving frontend and backend technologies, database systems, REST APIs, and machine learning workflows. Interested in building meaningful technology solutions, learning through practical implementation, and solving real-world problems.",
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Systems (Third-Year Student)",
+      "institution": "[University / Institution Name]",
+      "expectedGraduation": "Expected Graduation: [Month Year]"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "items": "Python, JavaScript, TypeScript, Java, C++, SQL"
+    },
+    {
+      "category": "Frontend",
+      "items": "HTML, CSS, React, Next.js, Vite, Tailwind CSS"
+    },
+    {
+      "category": "Backend",
+      "items": "Node.js, Express.js, Flask, FastAPI, REST API Development"
+    },
+    {
+      "category": "Data Science & ML",
+      "items": "NumPy, Pandas, Matplotlib, Scikit-learn (Data Preprocessing, Feature Engineering, Regression, Classification, Clustering, PCA, Cross-Validation, Model Evaluation)"
+    },
+    {
+      "category": "Deep Learning",
+      "items": "PyTorch, Neural Networks, CNNs, RNNs, LSTMs, NLP"
+    },
+    {
+      "category": "Databases",
+      "items": "PostgreSQL, MySQL, SQLite, Prisma ORM, Supabase, Neon"
+    },
+    {
+      "category": "Tools & Platforms",
+      "items": "Git, GitHub, GitLab, VS Code, Figma, Docker, Vercel, Render, Netlify, Cloudinary"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Treehouse",
+      "subtitle": "Full-Stack Book-Sharing & Community Platform",
+      "stack": "React, TypeScript, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma, Supabase, Socket.IO",
+      "summary": "Built a community-driven platform enabling readers to list physical books for borrowing, swapping, selling, or renting, connect with peers, exchange real-time messages via Socket.IO, and participate in public or invite-only reading clubs."
+    },
+    {
+      "name": "Campus Business Hub",
+      "subtitle": "Student Entrepreneurship Marketplace",
+      "stack": "React, JavaScript, Vite, Python, Flask, PostgreSQL, Flask-SQLAlchemy, Cloudinary",
+      "summary": "Developed a mobile-friendly web marketplace connecting student-owned businesses with campus customers, featuring role-based access for visitors, students, business owners, and administrators, booking workflows, and cloud image storage."
+    },
+    {
+      "name": "Hobbyroom",
+      "subtitle": "Hobby Documentation & Community Platform",
+      "stack": "React, TypeScript, Vite, Tailwind CSS, Python, Flask, PostgreSQL, JWT",
+      "summary": "Created a platform for organizing personal Hobby Spaces, documenting work through Records and Projects with configurable public/private visibility, and connecting with peers."
+    },
+    {
+      "name": "FormIt",
+      "subtitle": "Survey Builder & Response Management Application",
+      "stack": "React, Vite, Node.js, Express.js, Prisma ORM, PostgreSQL, JWT",
+      "summary": "Implemented a full-stack survey application supporting user authentication, multi-type question creation (multiple-choice, checkbox, text), shareable survey links, and a response dashboard."
+    },
+    {
+      "name": "SafeVoice",
+      "subtitle": "Privacy-Conscious Web Application",
+      "stack": "Web Technologies",
+      "summary": "Designed around secure communication and user protection principles to support safer online interaction."
+    },
+    {
+      "name": "Tera",
+      "subtitle": "Smart Queue Management Platform (In Development)",
+      "stack": "Requirements Engineering & System Design",
+      "summary": "Authored comprehensive SRS, system architecture, database design, API specification, and queue-engine documentation for a multi-industry queue-management and waiting-time prediction platform."
+    }
+  ],
+  "community": [
+    {
+      "organization": "Athena Nexus — Women Community",
+      "role": "Co-founder",
+      "description": "Co-founded a community dedicated to connecting women, fostering collaboration and shared learning, and supporting personal and professional growth in a welcoming, empowering environment."
+    }
+  ]
+}

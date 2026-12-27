@@ -1,0 +1,38 @@
+{
+  "publicApproved": true,
+  "source": "Approved Strengths Profile",
+  "items": [
+    {
+      "strength": "Independent learning",
+      "context": "Has followed a structured AI and machine learning path through self-directed study alongside her Information Systems degree."
+    },
+    {
+      "strength": "Problem-solving",
+      "context": "Works methodically through technical problems and implementation challenges across frontend, backend, and database layers."
+    },
+    {
+      "strength": "Curiosity",
+      "context": "Explores software engineering, AI, machine learning, data science, and systems design."
+    },
+    {
+      "strength": "Practical thinking",
+      "context": "Prefers implementing working projects (such as Treehouse, Hobbyroom, and Campus Business Hub) alongside theoretical learning."
+    },
+    {
+      "strength": "Attention to detail",
+      "context": "Values implementation quality, accessibility, documentation-first engineering, and design consistency."
+    },
+    {
+      "strength": "Persistence",
+      "context": "Has continued developing technically demanding projects through multiple stages, audits, and iterations."
+    },
+    {
+      "strength": "Critical thinking",
+      "context": "Questions assumptions and wants to understand the reasoning behind technical decisions rather than copying patterns blindly."
+    },
+    {
+      "strength": "Project coordination",
+      "context": "Took a project management role in the Campus Business Hub team, coordinating documentation, architecture, and delivery."
+    }
+  ]
+}

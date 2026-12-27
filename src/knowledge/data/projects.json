@@ -1,0 +1,130 @@
+{
+  "publicApproved": true,
+  "items": [
+    {
+      "id": "tera",
+      "name": "Tera",
+      "classification": "portfolio",
+      "status": "Deployed web application (evolving alongside system design documentation)",
+      "summary": "A smart, multi-industry queue-management and waiting-time prediction platform built for Ethiopia, helping people find services, join queues remotely, and track live wait estimates.",
+      "problem": "Addresses long, unpredictable physical waiting lines at service centers by giving customers transparent queue status and estimated wait times before they arrive.",
+      "architecture": "Frontend web interface paired with structured requirements engineering, queue-engine lifecycle design, multi-counter scheduling, and API specifications.",
+      "technologies": ["React", "TypeScript", "System Design", "Queue Engine", "API Design"],
+      "features": [
+        "Service discovery and live queue status tracking (people ahead and estimated wait)",
+        "Remote queue joining and queue notifications",
+        "Multi-counter scheduling and priority queue design"
+      ],
+      "liveUrl": "https://tera-gilt.vercel.app/",
+      "githubUrl": null,
+      "source": "Tera documentation & live deployment"
+    },
+    {
+      "id": "hobbyhouse",
+      "name": "Hobbyhouse (Hobbyroom)",
+      "classification": "portfolio",
+      "status": "Deployed full-stack application",
+      "summary": "A personal hobby documentation and discovery platform (branded live as Hobbyroom) where people create Hobby Spaces, log learning through Records, organize Projects, and connect with peers.",
+      "problem": "Gives makers and learners a calm, dedicated place to document ongoing hobby progress—private or public—without the noise of mainstream social feeds.",
+      "architecture": "React + TypeScript + Vite frontend connected to a Node.js/Express TypeScript REST API, Prisma ORM, PostgreSQL, JWT authentication, and Cloudinary media storage.",
+      "technologies": ["React", "TypeScript", "Vite", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Cloudinary"],
+      "features": [
+        "Personal Hobby Spaces with configurable public or private visibility",
+        "Structured Records, Projects, and activity heatmap tracking",
+        "TypeScript Express backend with Prisma, PostgreSQL, JWT, and Cloudinary"
+      ],
+      "liveUrl": "https://hobbyroom.vercel.app/",
+      "githubUrl": "https://github.com/kalkidan404/Hobbyroom",
+      "source": "Hobbyroom repository & live deployment"
+    },
+    {
+      "id": "campus-business-hub",
+      "name": "Campus Business Hub",
+      "classification": "portfolio",
+      "status": "Implemented & deployed (ongoing production verification)",
+      "summary": "A mobile-friendly web marketplace connecting student-owned businesses with students at and around Addis Ababa University (4 Kilo campus). Kalkidan also took a project management role in the team.",
+      "problem": "Solves the fragmented discovery of student-run businesses on campus, where offerings were previously scattered across word-of-mouth and group chats.",
+      "architecture": "React + Vite frontend, Python/Flask REST API with session/CSRF protection, Neon PostgreSQL with Flask-SQLAlchemy, and Cloudinary image storage.",
+      "technologies": ["React", "JavaScript", "Vite", "Python", "Flask", "PostgreSQL", "SQLAlchemy", "Cloudinary"],
+      "features": [
+        "Four user roles: visitors, students, business owners, and administrators",
+        "Business profiles, categorized listings, bookings, and customer reviews",
+        "Flask REST API with session/CSRF protection and cloud image storage"
+      ],
+      "liveUrl": "https://campus-buisness-hub.vercel.app/",
+      "githubUrl": "https://github.com/kalkidan404/campus_buisness_hub",
+      "source": "Campus Business Hub repository & live deployment"
+    },
+    {
+      "id": "makingvillage",
+      "name": "MakingVillage (Kindred)",
+      "classification": "portfolio",
+      "status": "Deployed web application",
+      "summary": "A community-centered platform (branded live as Kindred — Good things happen together) designed for discovering shared activities and coordinating meaningful participation.",
+      "problem": "Helps people find local, purposeful group activities and stay connected with their community in a warm, approachable interface.",
+      "architecture": "React + Vite + Tailwind CSS frontend with light/dark theme support and responsive navigation.",
+      "technologies": ["React", "JavaScript", "Vite", "Tailwind CSS"],
+      "features": [
+        "Activity discovery feed and personal 'My activities' tracking",
+        "Light and dark theme support with editorial typography",
+        "Responsive community-first navigation"
+      ],
+      "liveUrl": "https://kindred-six-ecru.vercel.app/",
+      "githubUrl": "https://github.com/kalkidan404/MakingVillage",
+      "source": "MakingVillage repository & live deployment"
+    },
+    {
+      "id": "treehouse",
+      "name": "Treehouse",
+      "classification": "portfolio",
+      "status": "Deployed full-stack application",
+      "summary": "A physical book-sharing and community library platform where readers discover books, offer their own for borrowing, swapping, selling, or renting, message readers in real time, and join reading clubs.",
+      "problem": "Makes physical books easier to circulate within local reading communities instead of letting them sit unread on shelves.",
+      "architecture": "React + TypeScript + Vite + Tailwind CSS frontend, Node.js/Express backend, PostgreSQL + Prisma ORM on Supabase, JWT auth, and Socket.IO real-time messaging.",
+      "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Supabase", "Socket.IO"],
+      "features": [
+        "Borrow, swap, sell, and rent book listings with availability management",
+        "Reader connections and real-time direct messaging powered by Socket.IO",
+        "Public and private invite-only reading clubs"
+      ],
+      "liveUrl": "https://treehouse-black.vercel.app/",
+      "githubUrl": "https://github.com/kalkidan404/Treehouse",
+      "source": "Treehouse repository & live deployment"
+    },
+    {
+      "id": "ai-ml-study",
+      "name": "Self-Directed AI & Machine Learning Learning Path",
+      "classification": "learning",
+      "status": "Ongoing structured study & practical exercises",
+      "summary": "Structured self-directed study in data science, machine learning, and deep learning—combining theoretical understanding with practical implementation.",
+      "problem": "Building strong foundations in data preprocessing, model evaluation, and neural architectures beyond classroom theory.",
+      "technologies": ["Python", "NumPy", "Pandas", "Matplotlib", "Scikit-learn", "PyTorch"],
+      "features": [
+        "Data cleaning, descriptive statistics, hypothesis testing, and visualizations (e.g., survey data analysis)",
+        "Supervised and unsupervised ML workflows: regression, classification, clustering, PCA, cross-validation",
+        "Deep learning fundamentals with PyTorch: neural networks, CNNs, RNNs, LSTMs, and NLP"
+      ],
+      "source": "Approved learning profile & local analysis workspace"
+    },
+    {
+      "id": "formit-learning",
+      "name": "FormIt (Survey Builder)",
+      "classification": "learning",
+      "status": "Completed learning/full-stack project (not in the 5-project portfolio showcase)",
+      "summary": "A full-stack survey builder and response management app supporting user authentication, multiple question types, shareable survey links, and a response dashboard.",
+      "technologies": ["React", "Vite", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "JWT"],
+      "githubUrl": "https://github.com/kalkidan404/survey_App",
+      "liveUrl": "https://survey-app-two-phi.vercel.app/",
+      "source": "survey_App repository"
+    },
+    {
+      "id": "royalview-kmedia-learning",
+      "name": "Earlier Full-Stack & Frontend Practice Projects (RoyalView, Kmedia, FoodOrder)",
+      "classification": "experiment",
+      "status": "Earlier practice & learning builds (not in the 5-project portfolio showcase)",
+      "summary": "Early hands-on builds created to practice external API integration (RoyalView movie discovery), social feeds (Kmedia), and online ordering with Chapa payment integration (FoodOrder).",
+      "technologies": ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express", "PostgreSQL", "Prisma"],
+      "source": "Earlier portfolio archive"
+    }
+  ]
+}

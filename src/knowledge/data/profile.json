@@ -1,0 +1,31 @@
+{
+  "publicApproved": true,
+  "source": "Approved Portfolio Profile",
+  "name": "Kalkidan Shewit",
+  "headline": "Information Systems Student | Software Development | AI & Machine Learning",
+  "location": "Addis Ababa, Ethiopia",
+  "email": "kalrokal000@gmail.com",
+  "links": {
+    "github": "https://github.com/kalkidan404",
+    "linkedin": "https://www.linkedin.com/in/kalkidan-shewit-9601a8367",
+    "x": "https://x.com/Kalkidan404"
+  },
+  "introduction": "Kalkidan is an Information Systems student interested in building meaningful technology and understanding how software systems solve real-world problems. Her interests span software development, data science, artificial intelligence, and machine learning. She enjoys learning technologies through practical implementation, experimenting with ideas, and developing projects that combine technical problem-solving with real user needs. She is particularly interested in the intersection of technology, accessibility, and human experiences.",
+  "education": {
+    "degree": "Bachelor of Science in Information Systems",
+    "year": "Third-year university student",
+    "focusAreas": [
+      "Software Development",
+      "Database Systems",
+      "System Design & Analysis",
+      "Artificial Intelligence & Machine Learning"
+    ]
+  },
+  "community": [
+    {
+      "organization": "Athena Nexus — Women Community",
+      "role": "Co-founder",
+      "description": "A welcoming space where women connect, collaborate, and learn from one another—rooted in shared learning, mutual support, and empowering women in personal and professional growth."
+    }
+  ]
+}
