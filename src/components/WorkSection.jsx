@@ -150,7 +150,10 @@ export default function WorkSection() {
           {PROJECTS.map((project) => {
             const isOpen = openProjectId === project.id;
             return (
-              <div key={project.id} className="envelope-item">
+              <div
+                key={project.id}
+                className={`envelope-item ${isOpen ? "is-open" : ""}`}
+              >
                 <button
                   type="button"
                   className="envelope-trigger"
@@ -195,6 +198,21 @@ export default function WorkSection() {
 
                 {isOpen && (
                   <div className="envelope-letter-expanded">
+                    <div className="letter-topbar">
+                      <span className="eyebrow">
+                        LETTER {project.index} / {project.category}
+                      </span>
+                      <button
+                        type="button"
+                        className="letter-close-btn"
+                        onClick={() => setOpenProjectId(null)}
+                        aria-label={`Close ${project.title} details`}
+                      >
+                        ×
+                      </button>
+                    </div>
+
+                    <h4 className="letter-heading">{project.title}</h4>
                     <p className="letter-description">{project.description}</p>
 
                     <p className="letter-problem">

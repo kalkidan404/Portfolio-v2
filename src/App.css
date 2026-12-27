@@ -631,6 +631,20 @@ html[data-theme="dark"] .btn-secondary {
   flex-direction: column;
 }
 
+@media (min-width: 768px) {
+  .envelope-item.is-open {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(270px, 340px) minmax(0, 1fr);
+    gap: 36px;
+    align-items: start;
+  }
+
+  .envelope-item.is-open .envelope-letter-expanded {
+    margin-top: 0;
+  }
+}
+
 .envelope-trigger {
   width: 100%;
   text-align: left;
@@ -1029,8 +1043,41 @@ html[data-theme="dark"] .btn-secondary {
   margin-top: 14px;
   background-color: var(--surface);
   border: 1px solid var(--rule-strong);
-  padding: 22px 24px;
+  padding: 26px 30px;
   animation: fadeSlide 0.2s ease;
+}
+
+.letter-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.letter-close-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--rule-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+
+.letter-close-btn:hover {
+  border-color: var(--ink);
+  background-color: var(--ground);
+}
+
+.letter-heading {
+  margin: 0 0 12px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 400;
+  line-height: 1.15;
 }
 
 @keyframes fadeSlide {
