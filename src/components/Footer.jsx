@@ -9,8 +9,8 @@ export default function Footer() {
             <img src="/butterfly.svg" alt="" aria-hidden="true" />
             <div>
               <p className="footer-name">{PROFILE.name}</p>
-              <p className="footer-tagline portfolio-quote">
-                Talk to yourself, then deploy.
+              <p className="footer-tagline">
+                Stay curious. Build thoughtfully.
               </p>
             </div>
           </div>

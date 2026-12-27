@@ -16,9 +16,9 @@ export default function Hero() {
         <div className="hero-topbar">
           <div className="hero-vol">
             <img src="/butterfly.svg" alt="" aria-hidden="true" />
-            <span className="portfolio-quote">Talk to yourself, then deploy.</span>
+            <span>{PROFILE.brandSub}</span>
           </div>
-          <p className="eyebrow hero-desktop-label">PERSONAL PORTFOLIO</p>
+          <p className="eyebrow">PERSONAL PORTFOLIO</p>
         </div>
 
         <div className="hero-content">
@@ -26,8 +26,8 @@ export default function Hero() {
             <p className="eyebrow hero-mobile-eyebrow">— PERSONAL PORTFOLIO</p>
 
             <h1 className="hero-title">
-              Small details.
-              <span className="hero-title-accent">Big questions.</span>
+              Talk to yourself,
+              <span className="hero-title-accent">then deploy.</span>
             </h1>
 
             <p className="hero-subtitle">
