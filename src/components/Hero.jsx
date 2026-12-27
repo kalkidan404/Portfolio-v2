@@ -16,9 +16,9 @@ export default function Hero() {
         <div className="hero-topbar">
           <div className="hero-vol">
             <img src="/butterfly.svg" alt="" aria-hidden="true" />
-            <span>{PROFILE.brandSub}</span>
+            <span className="portfolio-quote">Talk to yourself, then deploy.</span>
           </div>
-          <p className="eyebrow">PERSONAL PORTFOLIO</p>
+          <p className="eyebrow hero-desktop-label">PERSONAL PORTFOLIO</p>
         </div>
 
         <div className="hero-content">

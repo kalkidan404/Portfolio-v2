@@ -327,6 +327,22 @@ html[data-theme="dark"] .hero-bg-scrim {
   height: 15px;
 }
 
+.portfolio-quote {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.hero-vol .portfolio-quote {
+  font-size: 14px;
+}
+
+.footer-tagline.portfolio-quote {
+  font-size: 14px;
+}
+
 .hero-content {
   display: flex;
   align-items: center;
@@ -1790,9 +1806,13 @@ html[data-theme="dark"] .field-error {
   }
 
   .hero-bg-layer,
-  .hero-topbar,
+  .hero-desktop-label,
   .hero-bottom-bar {
     display: none;
+  }
+
+  .hero-topbar {
+    margin-bottom: 16px;
   }
 
   .hero-mobile-eyebrow {
